@@ -14,6 +14,7 @@ while True:
 
     opcion =input("Elige una opción: ")
 
-    if
+    if opcion == "1":
+        num1 = 
        
     
